@@ -1,8 +1,10 @@
 import React from 'react'
-
+import Layout from './components/layout/Layout'
 function App() {
   return (
-    <div className='border'>App</div>
+    <div className='border'>
+      <Layout></Layout>
+    </div>
   )
 }
 
